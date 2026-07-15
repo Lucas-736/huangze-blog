@@ -1,18 +1,20 @@
 # 部署到 Vercel + 绑定 tomdevid736.de5.net
 
-## 一、推代码到 GitHub（推荐）
+> **最短路径**：本机的 Claude Code 已连接 Vercel 连接器，可以直接把本地文件部署到 Vercel（不需要 GitHub、不需要 Vercel CLI）。在对话里说"部署到 Vercel"即可。
+> 下面的 GitHub 路径仍然推荐做，好处是以后 `git push` 就自动重新部署。
+
+## 一、推代码到 GitHub（推荐，可后补）
+
+本地已有 main 分支的初始提交，只差远程仓库：
 
 ```bash
 cd /Users/tom/Documents/huangze-blog
-git add .
-git commit -m "Initial Astrofy blog for tomdevid736.de5.net"
 # 在 GitHub 新建空仓库后：
 git remote add origin https://github.com/你的用户名/huangze-blog.git
-git branch -M main
 git push -u origin main
 ```
 
-## 二、Vercel 导入项目
+## 二、Vercel 导入项目（网页方式，与连接器部署二选一）
 
 1. 打开 https://vercel.com 登录（可用 GitHub 账号）
 2. **Add New… → Project** → 选中 `huangze-blog` 仓库
