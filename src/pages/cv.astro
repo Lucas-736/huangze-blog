@@ -1,0 +1,90 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TimeLineElement from "../components/cv/TimeLine.astro";
+---
+
+<BaseLayout title="简历" sideBarActiveItemID="cv">
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">简介</div>
+  </div>
+
+  <div class="mb-10 text-justify">
+    黄泽，上海。华东理工大学生物工程本科，华南理工大学生物医学科学与工程学院生物学硕士（2026.09 起）。
+    研究兴趣：生物信息学与组学数据分析在 RNA 疫苗、基因递送、纳米药物递送及免疫治疗方向中的应用。
+    熟悉 Python / R 基础转录组分析流程，以及常见生物信息学数据库与实验技能。
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">教育经历</div>
+  </div>
+
+  <div class="time-line-container grid gap-4 mb-10">
+    <TimeLineElement
+      title="生物学 硕士"
+      subtitle="2026.09 – 至今 · 华南理工大学 · 生物医学科学与工程学院"
+    >
+      研究兴趣：生物信息学、组学数据分析、RNA 疫苗 / 基因递送 / 纳米药物 / 免疫治疗相关应用。
+    </TimeLineElement>
+    <TimeLineElement
+      title="生物工程 本科"
+      subtitle="2022.09 – 2026.06 · 华东理工大学（211）"
+    >
+      GPA 3.6/4.0 · 专业排名 8/52 · CET-6。课程包括生物信息学、Python、分子生物学、基因工程等。
+    </TimeLineElement>
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">科研项目</div>
+  </div>
+
+  <div class="time-line-container mb-10">
+    <TimeLineElement
+      title="本科毕业论文 · 普鲁士蓝类似物固定双酶级联合成谷胱甘肽"
+      subtitle="2026.02 – 2026.05"
+    >
+      构建 GshF/PPK@PBA 固定化双酶级联体系；参与载体筛选、蛋白表达纯化、酶活与材料表征；优化缓冲与酶载量，完成 GSH 合成及抗氧化/伤口愈合相关验证。
+    </TimeLineElement>
+    <TimeLineElement
+      title="第十届全国大学生生命科学竞赛 · 第二负责人"
+      subtitle="2024.07 – 2025.05 · 上海市三等奖"
+    >
+      高熵普鲁士蓝类似物纳米酶与谷胱甘肽可视化检测；纳米材料合成、催化评价、微流控纸基装置开发。
+    </TimeLineElement>
+    <TimeLineElement
+      title="上海市级大创 · 新型细菌纤维素湿敷片 · 核心成员"
+      subtitle="2024.05 – 2025.05"
+    >
+      菌株培养与发酵优化、材料处理与功能成分复配；结合实验与市场调研完成产品定位与产业化方案。
+    </TimeLineElement>
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">荣誉奖项</div>
+  </div>
+
+  <ul class="list-disc mx-6 mb-10 grid gap-2">
+    <li>2023–2024 学年上海市奖学金</li>
+    <li>第十届全国大学生生命科学竞赛上海市三等奖</li>
+    <li>中国国际大学生创新大赛产业赛道上海市铜奖</li>
+    <li>华东理工大学优秀奖学金二等奖（2022–2023、2023–2024）</li>
+    <li>华东理工大学校优秀学生、社会工作奖 B 等</li>
+    <li>「外研社·国才杯」全国大学生外语能力大赛校级一等奖</li>
+  </ul>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">技能</div>
+  </div>
+
+  <ul class="list-disc md:columns-3 columns-2 mx-6">
+    <li>RNA-seq 差异表达流程</li>
+    <li>Python</li>
+    <li>R / DESeq2</li>
+    <li>clusterProfiler</li>
+    <li>ggplot2</li>
+    <li>NCBI / GEO / BLAST</li>
+    <li>GO / KEGG 富集</li>
+    <li>Origin / PyMOL</li>
+    <li>ELISA / HPLC 等实验</li>
+    <li>Obsidian 知识管理</li>
+  </ul>
+</BaseLayout>

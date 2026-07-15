@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HorizontalCard from "../components/HorizontalCard.astro";
+---
+
+<BaseLayout title="项目" sideBarActiveItemID="projects">
+  <div>
+    <div class="text-3xl w-full font-bold mb-5">科研与竞赛</div>
+  </div>
+
+  <HorizontalCard
+    title="GshF/PPK@PBA 固定化双酶级联合成谷胱甘肽"
+    img="/post_img.webp"
+    desc="本科毕设：针对 GSH 酶法合成中 ATP 依赖与游离酶稳定性问题，构建固定化双酶级联体系，完成表征、条件优化与应用验证。"
+    url="/blog/"
+    badge="毕设"
+    tags={["酶工程", "材料", "GSH"]}
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="高熵普鲁士蓝纳米酶 · GSH 可视化检测"
+    img="/post_img.webp"
+    desc="生命科学竞赛第二负责人：纳米酶设计、比色检测条件优化、微流控纸基分析装置开发。上海市三等奖。"
+    url="/blog/"
+    badge="竞赛"
+    tags={["纳米酶", "检测", "微流控"]}
+  />
+  <div class="divider my-0"></div>
+  <HorizontalCard
+    title="新型细菌纤维素湿敷片"
+    img="/post_img.webp"
+    desc="上海市级大创核心成员：发酵优化、材料处理、维生素 C / 透明质酸等功能成分复配与产品方案。"
+    url="/blog/"
+    tags={["生物材料", "大创"]}
+  />
+
+  <div>
+    <div class="text-3xl w-full font-bold mb-5 mt-10">学习与知识工程</div>
+  </div>
+
+  <HorizontalCard
+    title="个人博客（本站）"
+    img="/post_img.webp"
+    desc="基于 Astrofy 模板搭建：用 Markdown 公开生物信息学学习笔记，把 Obsidian 第二大脑中可公开内容逐步输出。"
+    url="/blog/"
+    badge="进行中"
+    tags={["Astro", "博客"]}
+  />
+</BaseLayout>
